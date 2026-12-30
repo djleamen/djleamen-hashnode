@@ -1,6 +1,6 @@
 # djleamen-hashnode
 
-Markdown copies of my blog posts and project updates. I write about AI, cloud, quantum computing and what I'm building.
+Markdown copies of my blog posts. I write about AI, cloud, quantum computing and what I'm building.
 
 ## Articles
 
@@ -19,12 +19,6 @@ Markdown copies of my blog posts and project updates. I write about AI, cloud, q
 | 2025-04-15 | [Is AI Safety Keeping Up with AI Progress?](cm9hu9t4v000209la24sa61eo.md) | [Medium](https://medium.com/@djleamen/is-ai-safety-keeping-up-with-ai-progress-9d2defd28e16) |
 | 2025-03-18 | [Building SUSTAIN: How a Hackathon Spark Transformed My Career and Commitment to Sustainable AI](cm8f513hc000609ib17u0dkni.md) | [Medium](https://medium.com/@djleamen/building-sustain-how-a-hackathon-spark-transformed-my-career-and-commitment-to-sustainable-ai-f4c019890a89) |
 
-## Patreon updates
-
-- [2025-12-13](p-12-13-25.md)
-- [2025-12-06](p-12-06-25.md)
-- [2025-12-04](p-12-04-25.md)
-
 ## File names
 
-Hashnode names the `cm….md` files when it backs up a post, so don't rename them. The `p-MM-DD-YY.md` files are Patreon posts.
+Hashnode names the `cm….md` files when it backs up a post, so don't rename them.
